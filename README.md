@@ -109,13 +109,4 @@ npm start
 
 ---
 
-## 🔍 Final Thoughts
-
-App is built cleanly following React & Flask best practices.
-Code is structured for maintainability and clarity, with small UX touches like time-ago timestamps, token auto-refreshing, and pagination controls to improve usability.
-
-It’s a **practice project** to demonstrate technical skills — not tied to any company or test.
-
----
-
 **Built by:** Abdullah Hussain
